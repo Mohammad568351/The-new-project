@@ -1,0 +1,26 @@
+/*
+1. Difference between Declaration, Initialization, and Re-assignment:
+
+- Declaration means creating a variable without giving it a value yet. Example: let x;
+- Initialization means giving the variable its first value. Example: x = 10;
+- Re-assignment means changing the value of the variable later. Example: x = 20;
+
+2. Types of Scope in JavaScript:
+
+- Global Scope: Variables declared outside any function are accessible everywhere.
+- Function Scope: Variables declared inside a function can only be used inside that function.
+- Block Scope: Variables declared inside {} using let or const can only be used inside that block.
+
+3. What happens if you try to redeclare a let or const variable?
+If you try to redeclare a variable with let or const in the same scope, you get an error.
+
+
+4. What happens if you try to use a variable before it is declared?
+- For var: The variable exists but is undefined because of hoisting.
+- For let and const: You get a ReferenceError because they are not initialized before declaration.
+
+5. When should you use var to declare variables?
+You should almost never use var in modern JavaScript. Instead, use let for changeable values and const for values that don’t change. Use var only if you are working on old code that requires it.
+
+
+*/
